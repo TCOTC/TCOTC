@@ -4,8 +4,8 @@ I'm Jeffrey Chen, I'm a software learner 👨‍💻 who is passionate about ope
 
 I'm also a self proclaimed graphic designer and internet surfer🏄‍♂️.
 
-- 🔭 I'm currently contributing to [SiYuan Note](https://github.com/siyuan-note/siyuan) and its ecosystem including [Whisper Theme](https://github.com/TCOTC/Whisper), [Snippets Plugin](https://github.com/TCOTC/snippets), and other extensions. I'm also maintaining [SiYuan Bazaar](https://github.com/siyuan-note/bazaar), the community marketplace for SiYuan plugins, themes, icons, templates and widgets
-- 🌱 I’m currently learning JavaScript
+- 🔭 I'm currently contributing to [SiYuan Note](https://github.com/siyuan-note/siyuan) and its ecosystem, including more than 20 [extensions](https://github.com/TCOTC/siyuan-packages). I'm also maintaining [SiYuan Bazaar](https://github.com/siyuan-note/bazaar), the community marketplace for SiYuan plugins, themes, icons, templates and widgets
+- 🌱 I’m currently learning TypeScript and Go
 - 💬 Ask me about: tech, memes, anime
 - 😄 Pronouns: he/him
 
@@ -18,5 +18,3 @@ I'm also a self proclaimed graphic designer and internet surfer🏄‍♂️.
   </picture>
 </a>
 <!-- Made with [OSS Insight](https://ossinsight.io/) -->
-
-> El Psy Kongroo
