@@ -9,12 +9,19 @@ I'm also a self proclaimed graphic designer and internet surfer🏄‍♂️.
 - 💬 Ask me about: tech, memes, anime
 - 😄 Pronouns: he/him
 
-[![JeffreyChen](https://github-readme-stats.vercel.app/api?username=TCOTC&show_icons=true&theme=transparent&hide_title=true&count_private=true)](https://mytemos.com/)
+<p align="left">
+  <a href="https://mytemos.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+      <img alt="GitHub stats of @TCOTC" src="./profile/stats.svg">
+    </picture>
+  </a>
+</p>
 
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=78434827" target="_blank" style="display: block" align="center">
+<p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=78434827&image_size=auto&color_scheme=dark" width="771" height="auto">
-    <img alt="Dashboard stats of @TCOTC" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=78434827&image_size=auto&color_scheme=light" width="771" height="auto">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
+    <img alt="Top languages of @TCOTC" src="./profile/top-langs.svg">
   </picture>
-</a>
-<!-- Made with [OSS Insight](https://ossinsight.io/) -->
+</p>
+<!-- Cards are generated daily by .github/workflows/readme-cards.yml -->
