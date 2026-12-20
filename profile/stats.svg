@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Jeffrey Chen&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 631, Total Commits  (last year) : 2325, Total PRs: 859, Total Issues: 4805, Contributed to (last year): 74</desc>
+        <desc id="descId">Total Stars Earned: 631, Total Commits  (last year) : 2329, Total PRs: 859, Total Issues: 4806, Contributed to (last year): 74</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 11.665547179825804;
+        stroke-dashoffset: 11.679480904842094;
       }
     }
   
